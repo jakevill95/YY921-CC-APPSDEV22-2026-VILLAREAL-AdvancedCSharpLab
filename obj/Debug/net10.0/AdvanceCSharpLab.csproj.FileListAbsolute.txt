@@ -1,0 +1,14 @@
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\bin\Debug\net10.0\AdvanceCSharpLab.exe
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\bin\Debug\net10.0\AdvanceCSharpLab.deps.json
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\bin\Debug\net10.0\AdvanceCSharpLab.runtimeconfig.json
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\bin\Debug\net10.0\AdvanceCSharpLab.dll
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\bin\Debug\net10.0\AdvanceCSharpLab.pdb
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.AssemblyInfoInputs.cache
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.AssemblyInfo.cs
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.csproj.CoreCompileInputs.cache
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.dll
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\refint\AdvanceCSharpLab.dll
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.pdb
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\AdvanceCSharpLab.genruntimeconfig.cache
+C:\CC-APPSDEV22\Prelim\Week2\AdvanceCSharpLab\obj\Debug\net10.0\ref\AdvanceCSharpLab.dll
